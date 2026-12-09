@@ -11,23 +11,12 @@ featured: true
 
 ## Project Overview
 
-For my Statics class at Cornell, we were asked to design a 
-pedestrian bridge that could withstand different loading 
-conditions.
+For my Statics class at Cornell, I was asked to design a pedestrian bridge that could withstand different loading conditions.
 
-For my design, I decided to go with a Warren truss because of 
-its simple geometry, infomration which I got online. I chose a height of 2.5 meters since the 
-bridge would be located over a gorge, and I wanted to account 
-for the safety of pedestrians.
+For my design, I selected a Warren truss because of its simple geometry and efficient load distribution. I chose a height of 2.5 meters to provide adequate clearance over the gorge and account for pedestrian safety.
 
-Most of the project was done through hand calculations. I went 
-through different design iterations, changing the materials and 
-cross-sections of the members to try to find a good balance 
-between weight, strength, and cost.
+Most of the project was completed through hand calculations. I evaluated several design iterations, changing member materials and cross-sections to balance weight, strength, and cost.
 
 ## Project Report
 
-The full project, including my drawings, calculations, and 
-design iterations, can be found in the PDF below.
-
-[Download Project Report]({{ "/assets/Truss_Project.pdf" | relative_url }})
+This page currently does not link to a report until `Truss_Project.pdf` is uploaded to the `assets` folder.
