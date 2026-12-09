@@ -1,0 +1,33 @@
+---
+layout: project
+title: Truss Bridge Design
+description: Statics Final Design Project
+technologies:
+  - Engineering Statics
+  - Structural Analysis
+  - Hand Calculations
+featured: true
+---
+
+## Project Overview
+
+For my Statics class at Cornell, we were asked to design a 
+pedestrian bridge that could withstand different loading 
+conditions.
+
+For my design, I decided to go with a Warren truss because of 
+its simple geometry, infomration which I got online. I chose a height of 2.5 meters since the 
+bridge would be located over a gorge, and I wanted to account 
+for the safety of pedestrians.
+
+Most of the project was done through hand calculations. I went 
+through different design iterations, changing the materials and 
+cross-sections of the members to try to find a good balance 
+between weight, strength, and cost.
+
+## Project Report
+
+The full project, including my drawings, calculations, and 
+design iterations, can be found in the PDF below.
+
+[Download Project Report]({{ "/assets/Truss_Project.pdf" | relative_url }})
